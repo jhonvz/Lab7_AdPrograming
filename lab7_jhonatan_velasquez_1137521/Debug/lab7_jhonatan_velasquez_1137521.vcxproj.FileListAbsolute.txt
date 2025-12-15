@@ -1,0 +1,4 @@
+C:\Users\jvela\source\repos\lab7_jhonatan_velasquez_1137521\lab7_jhonatan_velasquez_1137521\Debug\lab7_jhonatan_velasquez_1137521.vcxproj.AssemblyReference.cache
+C:\Users\jvela\source\repos\lab7_jhonatan_velasquez_1137521\lab7_jhonatan_velasquez_1137521\Debug\lab7jhonatanvelasquez1137521.MyForm.resources
+C:\Users\jvela\source\repos\lab7_jhonatan_velasquez_1137521\lab7_jhonatan_velasquez_1137521\Debug\lab7_jhonatan_velasquez_1137521.vcxproj.GenerateResource.cache
+C:\Users\jvela\source\repos\lab7_jhonatan_velasquez_1137521\lab7_jhonatan_velasquez_1137521\Debug\lab7jhonatanvelasquez1137521.MyForm2.resources

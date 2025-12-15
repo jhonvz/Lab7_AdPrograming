@@ -1,0 +1,7 @@
+﻿  MyForm.cpp
+D:\descargas\proyectos\progra av1\labs\lab7_jhonatan_velasquez_1137521\lab7_jhonatan_velasquez_1137521\MyForm.h(254,13): warning C4244: 'argumento': conversión de 'time_t' a 'unsigned int'; posible pérdida de datos
+  MyForm2.cpp
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+  Generando código...
+  MyForm.obj : se encontró un módulo MSIL; vinculación incremental deshabilitada para MSIL; ejecutando vínculo completo
+  lab7_jhonatan_velasquez_1137521.vcxproj -> D:\descargas\proyectos\progra av1\labs\lab7_jhonatan_velasquez_1137521\x64\Debug\lab7_jhonatan_velasquez_1137521.exe
